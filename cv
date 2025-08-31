@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himakesh Dileep Thottupura - e& Bidayati CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #e30613, #ff4757);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #ffd700, #ff6b35);
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95em;
+        }
+        
+        .main-content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            font-size: 1.4em;
+            color: #e30613;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e30613;
+            font-weight: 600;
+        }
+        
+        .objective {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #e30613;
+            font-style: italic;
+            color: #555;
+        }
+        
+        .education-item, .experience-item, .project-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 3px solid #ff4757;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .item-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 1.1em;
+        }
+        
+        .item-subtitle {
+            color: #666;
+            margin-top: 2px;
+        }
+        
+        .item-date {
+            color: #e30613;
+            font-weight: 500;
+            font-size: 0.95em;
+        }
+        
+        .item-description {
+            margin-top: 10px;
+            color: #555;
+        }
+        
+        .item-description ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .item-description li {
+            margin-bottom: 8px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid #e30613;
+        }
+        
+        .skill-category h4 {
+            color: #e30613;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .skill-tag {
+            background: #e30613;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+        
+        .achievements-list {
+            list-style: none;
+        }
+        
+        .achievements-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .achievements-list li:before {
+            content: "★";
+            color: #ffd700;
+            position: absolute;
+            left: 0;
+        }
+        
+        .languages {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .language-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #e30613;
+            min-width: 120px;
+        }
+        
+        .language-name {
+            font-weight: 600;
+            color: #e30613;
+        }
+        
+        .language-level {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .certificates {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .certificate-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #e30613;
+        }
+        
+        .certificate-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .certificate-description {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .cv-container {
+                margin: 10px;
+                border-radius: 0;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-content {
+                padding: 30px 20px;
+            }
+            
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <header class="header">
+            <h1>Himakesh Dileep Thottupura</h1>
+            <p class="subtitle">Applying for e& Bidayati Internship Programme</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>himakesh5@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+971 55 376 2020</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Dubai, UAE</span>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <span>LinkedIn Profile</span>
+                </div>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <section class="section">
+                <h2 class="section-title">Professional Objective</h2>
+                <div class="objective">
+                    Ambitious Business student specializing in Accounting & Finance, seeking to contribute to e&'s digital transformation and business development initiatives through the Bidayati Internship Programme. Eager to apply financial analysis expertise, technical proficiency, and problem-solving skills to support e&'s strategic objectives while gaining invaluable experience in the telecommunications and technology sector.
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Education</h2>
+                <div class="education-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">Bachelor of Business (Accounting & Finance)</div>
+                            <div class="item-subtitle">University of Wollongong</div>
+                        </div>
+                        <div class="item-date">Sep 2023 – Present</div>
+                    </div>
+                    <div class="item-description">
+                        Dubai, United Arab Emirates<br>
+                        <strong>Relevant Coursework:</strong> Financial Analysis, Business Strategy, Data Analytics, Corporate Finance
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="experience-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">Finance Intern</div>
+                            <div class="item-subtitle">Varma Raja & Associates, Chartered Accountants</div>
+                        </div>
+                        <div class="item-date">Aug 2025 – Sep 2025</div>
+                    </div>
+                    <div class="item-description">
+                        Kerala, India
+                        <ul>
+                            <li>Managed financial data using Tally software, demonstrating proficiency in financial technology solutions</li>
+                            <li>Executed income tax computations for clients, showcasing analytical and problem-solving abilities</li>
+                            <li>Acquired foundational knowledge of auditing processes and contributed to accurate financial reporting</li>
+                            <li>Enhanced technical proficiency in professional environment and gained insights into industry best practices</li>
+                            <li>Developed understanding of regulatory compliance and financial governance standards</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Key Projects & Achievements</h2>
+                
+                <div class="project-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">Inter-School Business Pitch Competition Winner</div>
+                            <div class="item-subtitle">Amity University — Dubai, UAE</div>
+                        </div>
+                        <div class="item-date">2023</div>
+                    </div>
+                    <div class="item-description">
+                        Led a team of 4 in a business pitch competition, showcasing innovative business ideas and strategic thinking to a panel of judges. Demonstrated leadership, presentation skills, and entrepreneurial mindset.
+                    </div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">Financial Dashboard Development</div>
+                        </div>
+                        <div class="item-date">2025</div>
+                    </div>
+                    <div class="item-description">
+                        Developed a comprehensive financial dashboard in Excel to present key performance indicators (KPIs) for strategic decision-making. Utilized advanced Excel techniques, data visualization tools, and complex formulas to analyze and display financial metrics.
+                    </div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">Comprehensive Financial Analysis Report</div>
+                        </div>
+                        <div class="item-date">2024</div>
+                    </div>
+                    <div class="item-description">
+                        Conducted thorough financial analysis of company's balance sheet, income statement, and cash flow projections. Presented actionable findings and strategic recommendations for improving financial health and operational efficiency.
+                    </div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">QuickBooks Financial Management System</div>
+                        </div>
+                        <div class="item-date">2024</div>
+                    </div>
+                    <div class="item-description">
+                        Applied QuickBooks to record and categorize financial transactions, generating comprehensive reports including income statements and balance sheets. Ensured accuracy and integrity of financial data for effective decision-making.
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Technical & Professional Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Financial Software</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">QuickBooks</span>
+                            <span class="skill-tag">Tally</span>
+                            <span class="skill-tag">Excel Advanced</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Data & Analytics</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">Financial Modeling</span>
+                            <span class="skill-tag">KPI Dashboards</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Business Tools</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PowerPoint</span>
+                            <span class="skill-tag">Canva</span>
+                            <span class="skill-tag">Financial Reporting</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Core Competencies</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Teamwork</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Problem-Solving</span>
+                            <span class="skill-tag">Analytical Thinking</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certificates">
+                    <div class="certificate-item">
+                        <div class="certificate-title">Excel for Finance Professionals</div>
+                        <div class="certificate-description">Intensive course covering advanced Excel techniques, financial modeling, data analysis, and reporting best practices for finance roles.</div>
+                    </div>
+                    
+                    <div class="certificate-item">
+                        <div class="certificate-title">Climate Change and Sustainability Job Simulation</div>
+                        <div class="certificate-description">Forage - Immersive simulation developing practical skills to address climate challenges through sustainability strategies.</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Languages</h2>
+                <div class="languages">
+                    <div class="language-item">
+                        <div class="language-name">English</div>
+                        <div class="language-level">Proficiency C2</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">Malayalam</div>
+                        <div class="language-level">Native</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">French</div>
+                        <div class="language-level">Intermediate</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2 class="section-title">Why e& Bidayati?</h2>
+                <div class="objective">
+                    I am particularly drawn to e&'s position as a leading digital transformation enabler in the MENA region. My background in finance and business, combined with my technical skills and passion for innovation, aligns perfectly with e&'s mission to accelerate digital transformation. Through the Bidayati programme, I aim to contribute to e&'s strategic initiatives while developing expertise in telecommunications, technology, and digital business models that will shape the future of the industry.
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
